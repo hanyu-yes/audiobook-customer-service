@@ -1,0 +1,32 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# node
+node_modules/
+dist/
+.vite/
+
+# logs
+logs/
+*.log
+
+# generated
+.tmp-bench/
+ai-service/eval/reports/
+
+# editor / os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
