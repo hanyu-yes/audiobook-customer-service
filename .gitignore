@@ -30,3 +30,6 @@ ai-service/eval/reports/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# 个人文档（仅本地）
+项目总结与面试重点.md
